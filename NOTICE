@@ -1,0 +1,13 @@
+Pitaya Stem RF-DETR 768
+
+The release checkpoint is a modified version of Roboflow RF-DETR Seg
+Medium, trained for five dragon fruit stem disease labels with a shared
+image-level subject classifier and a 768 x 768 input.
+
+Upstream: https://github.com/roboflow/rf-detr
+RF-DETR by Roboflow, Inc. and contributors
+License: Apache License 2.0 (see LICENSE-Apache-2.0).
+
+The MIT-NC terms in LICENSE apply only to the publisher's contributions.
+They do not restrict rights independently granted by upstream licensors.
+Training images and third-party Python packages are not distributed here.

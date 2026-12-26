@@ -1,0 +1,29 @@
+MIT Non-Commercial License (MIT-NC)
+SPDX-License-Identifier: LicenseRef-MIT-NC
+
+Copyright (c) 2026 jikekei
+
+This license covers the original inference code, documentation and the
+publisher's contributions to the fine-tuned weights in this release
+(the "Materials"). The rights in upstream components remain governed by
+their own licenses, as described in NOTICE.
+
+Permission is granted free of charge to anyone obtaining the Materials to
+use, copy, modify, combine, publish, distribute and sublicense them solely
+for non-commercial purposes, subject to the following conditions:
+
+1. Keep this copyright notice and the full license with every copy or
+   substantial portion of the Materials, including redistributed weights.
+2. Non-commercial use means use that is not primarily intended for
+   commercial advantage or monetary compensation. Commercial use,
+   including selling the Materials, providing paid inference or integrating
+   the Materials into a commercial product, requires separate prior
+   written permission from the copyright holder.
+3. A sublicense may not grant broader rights to the Materials than these
+   terms permit.
+
+THE MATERIALS ARE PROVIDED AS IS, WITHOUT ANY EXPRESS OR IMPLIED WARRANTY,
+INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE
+OR NON-INFRINGEMENT. TO THE EXTENT PERMITTED BY LAW, THE COPYRIGHT HOLDER
+AND CONTRIBUTORS WILL NOT BE LIABLE FOR ANY CLAIM, LOSS OR DAMAGE ARISING
+FROM THE MATERIALS OR THEIR USE, WHETHER IN CONTRACT, TORT OR OTHERWISE.

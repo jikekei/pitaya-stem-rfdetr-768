@@ -1,0 +1,6 @@
+rfdetr==1.14.0
+torch>=2.6
+torchvision
+Pillow
+numpy
+pycocotools
